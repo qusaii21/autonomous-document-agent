@@ -1,0 +1,52 @@
+{
+  "notes": [
+    {
+      "task_id": 1,
+      "task_title": "Understand Project Requirements",
+      "is_sufficient": true,
+      "missing_points": [],
+      "inserted_task_title": null,
+      "raw_notes": ""
+    },
+    {
+      "task_id": 2,
+      "task_title": "Identify Assumptions",
+      "is_sufficient": true,
+      "missing_points": [],
+      "inserted_task_title": null,
+      "raw_notes": ""
+    },
+    {
+      "task_id": 3,
+      "task_title": "Generate Outline",
+      "is_sufficient": true,
+      "missing_points": [],
+      "inserted_task_title": null,
+      "raw_notes": ""
+    },
+    {
+      "task_id": 4,
+      "task_title": "Draft Content",
+      "is_sufficient": true,
+      "missing_points": [],
+      "inserted_task_title": null,
+      "raw_notes": ""
+    },
+    {
+      "task_id": 6,
+      "task_title": "Validate Output",
+      "is_sufficient": true,
+      "missing_points": [],
+      "inserted_task_title": null,
+      "raw_notes": ""
+    }
+  ],
+  "metrics": {
+    "execution_duration_seconds": 6.2,
+    "llm_call_count": 3,
+    "tasks_executed": 7,
+    "tasks_inserted": 1,
+    "document_size_bytes": 39875,
+    "generated_timestamp": "2026-07-08T20:31:55.037135+00:00"
+  }
+}

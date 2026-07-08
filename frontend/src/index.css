@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-canvas text-ink antialiased;
+  @apply dark:bg-canvas-dark dark:text-ink-dark;
+  font-feature-settings: "cv11", "ss01";
+}
+
+* {
+  @apply border-border dark:border-border-dark;
+}
+
+::selection {
+  background-color: rgba(91, 79, 233, 0.18);
+}
+
+/* Visible keyboard focus ring, kept subtle but always present */
+:focus-visible {
+  outline: 2px solid #5b4fe9;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(107, 109, 118, 0.3);
+  border-radius: 999px;
+}
