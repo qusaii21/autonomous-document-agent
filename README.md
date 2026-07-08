@@ -70,6 +70,11 @@ ground truth for the `llm_call_count` metric.
 
 ---
 
+
+https://github.com/user-attachments/assets/2ddd76b2-0e70-479b-a4f4-a972d314828e
+
+
+
 ## 3. Folder Structure
 
 ```
@@ -351,35 +356,4 @@ curl -X POST http://127.0.0.1:8000/agent \
 }
 ```
 
-## 16. Screenshots
 
-*(placeholders — capture these from your own run before submitting)*
-
-- `screenshots/dashboard-idle.png` — Dashboard before submitting a request
-- `screenshots/workflow-animation.png` — Workflow animation mid-execution
-- `screenshots/execution-timeline.png` — Task timeline with a reflection-inserted task
-- `screenshots/reflection-panel.png` — Assumptions + self-check notes
-- `screenshots/document-card.png` — Generated document card with metrics
-- `screenshots/history-sidebar.png` — History drawer
-- `screenshots/swagger-ui.png` — Swagger UI showing `/agent`
-
----
-
-## 17. Assignment Validation Checklist
-
-✅ FastAPI backend with `POST /agent`
-✅ Autonomous planning — LLM generates the plan, not hardcoded
-✅ Task generation — plan varies per request, 5–8+ tasks
-✅ Execution engine — pending → running → completed/failed lifecycle
-✅ Reflection / self-check — end-of-run review, can insert tasks
-✅ Memory — `GET /history`, persisted to `outputs/memory/history.json`
-✅ Tool orchestration — llm.py, doc_generator.py, mock_data.py, datetime_tool.py
-✅ DOCX generation — polished, styled, includes an execution-plan appendix
-✅ Error handling — LLM failures degrade to fallback plans/mock content, never crash the request
-✅ Request validation — null / non-string / empty / <5 chars all rejected with clean 422s
-✅ Two test cases — one standard, one ambiguous with missing info
-✅ REST API — `/agent`, `/history`, `/health`, `/files/documents/*`
-✅ Engineering improvement — Reflection (self-check + autonomous task insertion)
-✅ Groq call budget — reduced from ~15–20 to 3 calls per request
-✅ Modern frontend — React + Vite + TypeScript + Tailwind + Framer Motion + Axios
-✅ Execution metrics surfaced — duration, LLM call count, tasks executed/inserted, document size
